@@ -1,17 +1,18 @@
-Welcome to the Dynamic-Laser-scattering- wiki!
-
-This wiki is used as an experiment log
-
 # Experiment Log To do 1: Dynamic laser scattering
 
 
-Typical working logic:
- laser -> suspension -> diode  -> gain circuit  -> Arduino -> python
-                                Function generator————|
+## Typical working logic:
 
-1. Make suspension sample:  Lid should be put on the ring horizontally without an angle to minimize the bubble.
- 
-2. Test Arduino with function generator
- Test Gaussian beam Rayleigh Length
+```text
+test waist with diode---|             
+         laser -> convex lens -> suspension -> diode  -> gain circuit  -> Arduino -> python
+                                                        Function generator___|
+```
+### 1. Make suspension sample:  
+Lid should be put on the ring horizontally without an angle to minimize the bubble.
+
+### 2. Test Arduino with function generator
+  
+### 3. Test Gaussian beam Rayleigh Length
  Adjust scattering voltage into 0-3.3V
  Apply suspension
